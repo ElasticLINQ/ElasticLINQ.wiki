@@ -5,7 +5,7 @@
 * [Required] attribute on properties now indicates to Couchbase-style mapping that a nullable field can be used for type selection by adding Exists criteria to the filter
 
 ## Fixes
-* Returns correct document types for Couchbase-style mappings when Where was a null test.
+* Returns correct document types for Couchbase-style mappings when Where was a null test
 
 ## Engineering
 * Updated to latest XUnit (2.0.0-rc1), JSON.NET (6.0.8), NSubstitute (1.8.1.0), BCL.Build (1.0.21)
