@@ -3,8 +3,8 @@ If you are coming from LINQ to SQL (or Entity Framework) and are not particularl
 ## Number of results
 Because Elasticsearch is designed for large quantities of data by default it will only return 10 results. This default is the same in ElasticLINQ. If you want more results then either: 
 
-1. Set the ElasticConnectionOptions.SearchSizeDefault to a higher number, e.g. 10000
-2. Add the .Take operator to your query to specify how many results you want
+1. Set the `ElasticConnectionOptions.SearchSizeDefault` to a higher number, e.g. 10000
+2. Add the `.Take()` operator to your query to specify how many results you want
 
 ## Text searching
 By default text fields in Elasticsearch are analyzed and indexed to allow for efficient text searches.
@@ -35,5 +35,5 @@ ElasticLINQ does not support sorting using:
 3. filters on nested object
 4. specifying missing values come first or last
 
-Sorting by other types, not analyzed fields etc. as well as multilevel and descending sorting is fully handled by SortBy/SortByDescending/ThenBy/ThenByDescending LINQ operations.
+Sorting by other types, not analyzed fields etc. as well as multilevel and descending sorting is fully handled by `SortBy`/`SortByDescending`/`ThenBy`/`ThenByDescending` LINQ operations.
 
