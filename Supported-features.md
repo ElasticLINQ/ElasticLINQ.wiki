@@ -89,4 +89,4 @@ There is a static class called ElasticFields. This currently provides just Score
 Note: To specify a minimum score in a Where please use the MinScore extension method. ElasticFields.Score is not supported for this as only the >= operator would be valid.
 
 ### Mapping
-There is a mapping interface called IElasticMapping. A default CouchbaseElasticMapping is provided that maps against the current structure shown by Tier 3.
+There is a mapping interface called IElasticMapping. A default CouchbaseElasticMapping is provided that maps against a typical usage pattern.
