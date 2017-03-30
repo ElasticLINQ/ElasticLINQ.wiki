@@ -8,7 +8,7 @@ In the ElasticLINQ project the role of Benevolent Dictator (project leads) is sh
 
 In many ways, the role of the benevolent dictator is less about dictatorship and more about diplomacy. The key is to ensure that, as the project expands, the right people are given influence over it and the community rallies behind the vision of the project leads.
 
-##Committers
+## Committers
 
 Committers are contributors who have made sustained valuable contributions to the project and are now relied upon to both write code directly to the repository. In many cases they are programmers but it is also possible that they contribute in a different role. Typically, a committer will focus on a specific aspect of the project, and will bring a level of expertise and understanding that earns them the respect of the community and the project lead. The role of committer is not an official one; it is simply a position that influential members of the community will find themselves in as the project lead looks to them for guidance and support.
 
@@ -16,13 +16,13 @@ Committers have no authority over the overall direction of the project. However,
 
 **How to become one:** Be appointed by the Benevolent Dictator
 
-##Contributors
+## Contributors
 
 Contributors are community members who submit pull requests for the project. These pull requests may be a one-time occurrence or occur over time. Expectations are that contributors will submit pull requests that are small at first and will only grow larger once the contributor has built confidence in the quality of their pull requests.
 
 **How to become one:** Submit a pull request. We'll evaluate the request to determine if it aligns with the projects goals. In addition to the goal alignment there is also a requirement to include appropriate tests and these tests run without failure. If all of the requirements are met we’ll accept it and merge it into the project. Want to see who's working on what? https://github.com/CenturyLinkCloud/ElasticLINQ/commits/
 
-##Users
+## Users
 
 Users are community members who have a need for the project. They are the most important members of the community: without them, the project would have no purpose. Anyone can be a user; there are no specific requirements.
 
