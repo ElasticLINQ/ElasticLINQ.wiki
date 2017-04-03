@@ -19,7 +19,7 @@ Will return a whole number of results where 'and' is part of the name. Exact res
 
 If you want exact matching on a field such as in text IDs etc. then it is necessary to do two things:
 
-1. Specify the field is ['not_analyzed'](https://www.elastic.co/guide/en/elasticsearch/guide/current/mapping-intro.html) within the index for the type within Elasticsearch
+1. Specify the field is ['not_analyzed'](https://www.elastic.co/guide/en/elasticsearch/guide/current/mapping-intro.html) within the mapping for the type within Elasticsearch
 2. Add the [NotAnalyzed] attribute to the property on your class so ElasticLINQ knows too
 
 ## Ordering
